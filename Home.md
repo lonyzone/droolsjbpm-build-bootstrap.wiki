@@ -1,3 +1,5 @@
 Welcome to the droolsjbpm-build-bootstrap wiki!
 Welcome to the droolsjbpm-build-bootstrap wiki!
+Using the wiki sidebar, navigate to the page whose history you want to view.
+Wiki commit linkAt the top of the wiki, click the commits link.
 
